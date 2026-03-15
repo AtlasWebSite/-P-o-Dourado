@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padaria Pão Dourado — Artesanal desde 1978</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ NAVEGAÇÃO ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">🌾</span>
+        <span class="logo-text">Pão Dourado</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#whatsapp-section" class="nav-cta">Pedir Agora</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600&q=85&auto=format&fit=crop"
+        alt="Pães frescos recém-assados"
+        class="hero-img"
+        loading="eager"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Artesanal · Tradicional · Com Amor</p>
+      <h1 class="hero-title">
+        O cheiro do pão fresco<br />
+        <em>que aquece a alma</em>
+      </h1>
+      <p class="hero-subtitle">
+        Desde 1978 preparamos cada pão, bolo e salgado com ingredientes selecionados<br class="br-desktop" />
+        e o carinho de quem faz para a família.
+      </p>
+      <div class="hero-actions">
+        <a href="#produtos" class="btn btn-primary">Ver Cardápio</a>
+        <a href="#historia" class="btn btn-ghost">Nossa História</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desça para explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ░░ FAIXA DESTAQUE ░░ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Feito à mão todo dia</span>
+      <span>Ingredientes naturais</span>
+      <span>Receitas de família</span>
+      <span>Assado na hora</span>
+      <span>Feito à mão todo dia</span>
+      <span>Ingredientes naturais</span>
+      <span>Receitas de família</span>
+      <span>Assado na hora</span>
+    </div>
+  </div>
+
+  <!-- ░░ PRODUTOS ░░ -->
+  <section class="section produtos-section" id="produtos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nosso Cardápio</p>
+        <h2 class="section-title">Produtos da Padaria</h2>
+        <p class="section-desc">
+          Tudo preparado com farinha de qualidade, fermentação natural<br class="br-desktop" />
+          e muito amor. Venha experimentar!
+        </p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filtros" id="filtros">
+        <button class="filtro-btn active" data-categoria="todos">Todos</button>
+        <button class="filtro-btn" data-categoria="paes">Pães</button>
+        <button class="filtro-btn" data-categoria="bolos">Bolos</button>
+        <button class="filtro-btn" data-categoria="salgados">Salgados</button>
+      </div>
+
+      <!-- Grade de produtos -->
+      <div class="produtos-grid" id="produtos-grid"></div>
+    </div>
+  </section>
+
+  <!-- ░░ HISTÓRIA ░░ -->
+  <section class="section historia-section" id="historia">
+    <div class="container historia-container">
+      <div class="historia-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=85&auto=format&fit=crop"
+          alt="Interior aconchegante da padaria"
+          class="historia-img"
+          loading="lazy"
+        />
+        <div class="historia-badge">
+          <span class="badge-number">46</span>
+          <span class="badge-text">anos de<br/>tradição</span>
+        </div>
+      </div>
+      <div class="historia-texto">
+        <p class="section-eyebrow">Nossa História</p>
+        <h2 class="section-title left">Uma história<br /><em>de amor e farinha</em></h2>
+        <p>
+          Tudo começou em 1978, quando Dona Maria e Seu José abriram um pequeno forno
+          no bairro da Esperança. Com uma receita herdada da avó portuguesa e o sonho
+          de abastecer a vizinhança com pão quentinho todo dia, nasceu a
+          <strong>Padaria Pão Dourado</strong>.
+        </p>
+        <p>
+          Ao longo de décadas, a família foi crescendo junto com a padaria. Filhos e netos
+          aprenderam a arte da panificação e hoje mantêm vivas as receitas originais,
+          aliando técnicas tradicionais à qualidade moderna.
+        </p>
+        <p>
+          Hoje atendemos centenas de famílias por dia, mas cada pão ainda é feito com
+          a mesma dedicação do primeiro dia. Porque aqui, o ingrediente principal sempre
+          foi — e sempre será — o carinho.
+        </p>
+        <a href="#whatsapp-section" class="btn btn-primary">Peça o seu pão 🍞</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ HORÁRIOS ░░ -->
+  <section class="section horarios-section" id="horarios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Funcionamento</p>
+        <h2 class="section-title">Quando nos encontrar</h2>
+      </div>
+      <div class="horarios-grid">
+        <div class="horario-card destaque">
+          <div class="dia-label">Segunda a Sexta</div>
+          <div class="hora-range">06:00 — 20:00</div>
+          <div class="hora-tag aberto">Horário completo</div>
+        </div>
+        <div class="horario-card">
+          <div class="dia-label">Sábado</div>
+          <div class="hora-range">06:00 — 14:00</div>
+          <div class="hora-tag aberto">Meio período</div>
+        </div>
+        <div class="horario-card">
+          <div class="dia-label">Domingo</div>
+          <div class="hora-range">07:00 — 12:00</div>
+          <div class="hora-tag especial">Café da manhã</div>
+        </div>
+        <div class="horario-card fechado-card">
+          <div class="dia-label">Feriados</div>
+          <div class="hora-range">—</div>
+          <div class="hora-tag fechado">Consulte-nos</div>
+        </div>
+      </div>
+      <p class="horarios-obs">
+        📍 Rua das Flores, 247 · Bairro da Esperança · Tel: (31) 99999-0000
+      </p>
+    </div>
+  </section>
+
+  <!-- ░░ WHATSAPP CTA ░░ -->
+  <section class="section whatsapp-section" id="whatsapp-section">
+    <div class="container">
+      <div class="wpp-box">
+        <div class="wpp-text">
+          <p class="section-eyebrow light">Fácil e rápido</p>
+          <h2 class="wpp-title">Peça pelo WhatsApp<br /><em>e retire na hora!</em></h2>
+          <p class="wpp-desc">
+            Monte seu pedido e envie pelo WhatsApp. Confirmamos em minutos
+            e deixamos tudo quentinho esperando por você.
+          </p>
+        </div>
+        <div class="wpp-action">
+          <button class="btn-whatsapp" id="btn-whatsapp">
+            <svg class="wpp-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Fazer Pedido no WhatsApp
+          </button>
+          <p class="wpp-hint">Resposta em até 5 minutos ⚡</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ RODAPÉ ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🌾</span>
+        <span class="logo-text">Pão Dourado</span>
+        <p>Artesanal desde 1978</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#historia">História</a>
+        <a href="#horarios">Horários</a>
+      </div>
+      <p class="footer-copy">© 2024 Padaria Pão Dourado. Feito com 🍞 e carinho.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="#" class="wpp-float" id="wpp-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
